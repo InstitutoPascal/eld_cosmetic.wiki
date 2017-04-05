@@ -1,1 +1,0 @@
-Esta es la historia del usuario del sistema eld_cosmetic
