@@ -1,1 +1,0 @@
-Esto es la historia del usuario
